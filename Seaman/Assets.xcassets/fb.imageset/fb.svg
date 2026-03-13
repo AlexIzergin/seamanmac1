@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 27.3.1, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Слой_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 100 100" style="enable-background:new 0 0 100 100;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:url(#SVGID_1_);}
+	.st1{fill:#FFFFFF;}
+</style>
+<linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="-324.3765" y1="-252.968" x2="-324.3765" y2="-255.2471" gradientTransform="matrix(40 0 0 39.7778 13026.001 10156.8857)">
+	<stop  offset="0" style="stop-color:#3060AB"/>
+	<stop  offset="1" style="stop-color:#4BA8DE"/>
+</linearGradient>
+<path class="st0" d="M43.2,97.2C20.9,93.2,4,73.9,4,50.7c0-25.8,21.1-47,47-47s47,21.1,47,47c0,23.2-16.9,42.5-39.2,46.5l-2.6-2.1
+	H45.8L43.2,97.2z"/>
+<path class="st1" d="M69.3,63.8l2.1-13.1H58.9v-9.2c0-3.8,1.4-6.6,7-6.6h6.1V23c-3.3-0.5-7-0.9-10.3-0.9c-10.8,0-18.3,6.6-18.3,18.3
+	v10.3H31.7v13.1h11.7v33.1c2.6,0.5,5.2,0.7,7.7,0.7c2.6,0,5.2-0.2,7.7-0.7V63.8H69.3z"/>
+</svg>
